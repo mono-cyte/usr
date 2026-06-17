@@ -1,0 +1,13 @@
+
+
+[*]
+end_of_line = lf
+tab_width = 4
+indent_style = tab
+indent_size = 4
+insert_final_newline = false
+
+
+dfmt_curly_bracket_next_line = false
+dfmt_split_operator_at_line_end = false
+dfmt_brace_style = otbs

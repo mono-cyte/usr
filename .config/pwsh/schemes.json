@@ -1,0 +1,25 @@
+[
+	{
+		"background": "#161719",
+		"black": "#000000",
+		"blue": "#345c89", 
+		"brightBlack": "#000000",
+		"brightBlue": "#96b7fe",
+		"brightCyan": "#8599fd",
+		"brightGreen": "#50ab43",
+		"brightPurple": "#B9B6FC",
+		"brightRed": "#d74794",
+		"brightWhite": "#E0E0E0",
+		"brightYellow": "#d5de8e",
+		"cursorColor": "#D0D0D0",
+		"cyan": "#85BEFD",
+		"foreground": "#C5C8C6",
+		"green": "#4d8d42",
+		"name": "Atom",
+		"purple": "#6bace4",
+		"red": "#ffb9cd",
+		"selectionBackground": "#444444",
+		"white": "#E0E0E0",
+		"yellow": "#FFD7B1"
+	}
+]

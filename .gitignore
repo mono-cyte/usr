@@ -1,0 +1,12 @@
+.vscode/*
+
+.local/*
+
+.cache/*
+
+.cargo
+
+.rustup
+
+__pycache__
+.config/github-copilot/versions.json

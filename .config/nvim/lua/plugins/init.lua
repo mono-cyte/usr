@@ -1,0 +1,18 @@
+-- Load all plugins
+
+require("plugins.snacks")
+require("plugins.which-key")
+require("plugins.Comment")
+require("plugins.gitsigns")
+require("plugins.nvim-surround")
+require("plugins.flash")
+require("plugins.lualine")
+require("plugins.nvim-treesitter")
+require("plugins.maven")
+require("plugins.rainbow-delimiters")
+require("plugins.yazi")
+require("plugins.xmake-nvim")
+require("plugins.nvim-ufo")
+require("plugins.oil")
+require("plugins.overseer")
+require("plugins.ultimate-autopair")

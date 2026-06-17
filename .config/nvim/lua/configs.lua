@@ -1,0 +1,5 @@
+require("configs.options")
+require("configs.keymaps")
+require("configs.shell")
+require("configs.lsp")
+require("configs.addons")

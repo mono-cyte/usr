@@ -1,0 +1,26 @@
+# 支持所有Lua语法变体
+syntax = "All"
+
+# 行宽限制
+column_width = 240
+
+# 使用Unix风格换行符
+line_endings = "Unix"
+
+# 缩进配置
+indent_type = "Tabs"
+
+indent_width = 4
+
+# 字符串引号偏好
+quote_style = "AutoPreferDouble"  # 优先双引号
+
+# 函数调用括号
+call_parentheses = "Always"  # 总是保留括号
+
+# 不折叠简单语句
+collapse_simple_statement = "Never"
+
+# require语句排序
+[sort_requires]
+enabled = false

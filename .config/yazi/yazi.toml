@@ -1,0 +1,17 @@
+[mgr]
+linemode = "size"
+show_hidden = true
+
+[opener]
+edit = [
+  { run = '$EDITOR "$@"', block = true, for = "unix" },
+  { run = "%EDITOR% %*", block = true, desc = "Editor", for = "windows" },
+]
+
+[plugin]
+# 不稳定接口
+prepend_fetchers = [
+  # Git
+  { url = "*", run = "git", group = "git" },
+  { url = "*/", run = "git", group = "git" },
+]

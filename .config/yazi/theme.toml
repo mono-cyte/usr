@@ -1,0 +1,22 @@
+[git]
+modified   = { fg = "#ffa500", bold = true }   # 橙色加粗
+added      = { fg = "#2ecc71", bold = true }   # 翠绿加粗
+deleted    = { fg = "#e74c3c", bold = true }   # 红色加粗
+untracked  = { fg = "#f1c40f" }                # 黄色（普通）
+ignored    = { fg = "#7f8c8d", dim = true }    # 灰色淡化
+clean      = { fg = "#27ae60" }                # 普通绿色
+updated    = { fg = "#3498db", bold = true }   # 蓝色加粗
+unknown    = { fg = "#9b59b6", italic = true } # 紫色斜体
+
+modified_sign =  "✎"
+added_sign =     "+"
+unknown_sign  =  "?"
+untracked_sign = "!"
+ignored_sign =   "⊘"
+updated_sign =   "↻"
+deleted_sign  =  "⌦"
+clean_sign    =  "✓"
+
+
+[flavor]
+dark = "kanagawa-dragon"
